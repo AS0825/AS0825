@@ -1,4 +1,4 @@
-# Hi, I'm Abhijna Shetty 👋
+# Hi, I'm Abhijna Shetty
 
 🎓 4th Year Information Science & Engineering Student at Sahyadri College of Engineering and Management  
 💻 Aspiring Full Stack Developer | Web Developer  
@@ -19,7 +19,7 @@
 
 ---
 
-## 📂 Projects
+## Projects
 
 🔹 **Smart Port Monitoring System** – IoT-based environmental monitoring platform with real-time data tracking, cloud dashboards and predictive analytics.
 
@@ -35,7 +35,7 @@
 
 ---
 
-## 💼 Experience & Leadership
+## Experience & Leadership
 
 - **Co-founder – EcoCore:** Working on an IoT-enabled, biomass-powered commercial cooking solution for restaurants, hotels and small businesses.
 - **Team Lead – ISDC:** Led a team in planning and delivering client-based software projects.
@@ -44,7 +44,7 @@
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 - **LinkedIn:** [Abhijna Shetty](https://www.linkedin.com/in/abhijna-shetty-017b0b282/)
 - **GitHub:** [AS0825](https://github.com/AS0825)
@@ -52,4 +52,4 @@
 
 ---
 
-✨ *Always eager to learn, collaborate, solve problems and build impactful solutions!*
+ *Always eager to learn, collaborate, solve problems and build impactful solutions!*
